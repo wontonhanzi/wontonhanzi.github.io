@@ -2,9 +2,11 @@
 @font-face { font-family: Onest; src: url(onest-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0-FF, U+2000-206F; }
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fff, #0f1112); --text: light-dark(#111417, #f1f3f4); --muted: light-dark(#5c636a, #a2a9af);
-  --line: light-dark(#e3e6e8, #2a2e31); --band: light-dark(#e6f3ee, #15241f);
-  --jade: light-dark(#0b7156, #4cc39f); --hero: #0b7156;
+  --bg: #fff; --text: #111417; --muted: #5c636a; --line: #e3e6e8; --band: #e6f3ee;
+  --jade: #0b7156; --on-jade: #fff; --hero: #0b7156;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0f1112; --text: #f1f3f4; --muted: #a2a9af; --line: #2a2e31; --band: #15241f; --jade: #4cc39f; --on-jade: #06231a; }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -50,7 +52,7 @@ li + li { margin-top: 6px; }
 li::marker { color: var(--jade); }
 .addr { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 14px; }
 .addr a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; overflow-wrap: anywhere; }
-button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 22px; background: light-dark(#0b7156, #4cc39f); color: light-dark(#fff, #06231a); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 22px; background: var(--jade); color: var(--on-jade); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
 button:hover { opacity: .88; }
 
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
