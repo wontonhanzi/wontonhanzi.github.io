@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wonton Hanzi Privacy Policy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Wonton Hanzi handles your photos, text and other information.">
+<meta name="theme-color" content="#0b7156">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="top"><a class="brand" href="./"><img src="logo.png" width="34" height="34" alt="">Wonton Hanzi</a><a href="support">Support</a></div>
+<div class="lead"><h1>Wonton Hanzi Privacy Policy</h1><p>How the app handles your photos, text and other information.</p><p class="date">Effective date: December 30, 2026</p></div>
+</div></header>
+<div class="band"><div class="in sum"><div><h2>Read on your iPhone</h2><p>Photos and text are never uploaded to us.</p></div><div><h2>One outside service</h2><p>Google’s translation kit sends Google technical data, not your words.</p></div><div><h2>Not in the app</h2><p>Accounts, ads and tracking across other apps.</p></div></div></div>
+<main class="in body">
+<section><h2>What we collect</h2><div><p>We do not collect personal data through the app. Wonton Hanzi has no account, no ads and no analytics of our own. The app includes Google’s translation kit, which sends Google the technical data described under Translation.</p></div></section>
+<section><h2>Camera and photos</h2><div><p>If you open the Camera tab, iOS asks whether Wonton Hanzi may use the camera. The app looks for Chinese text in the camera view or in a photo you choose. This happens on your iPhone.</p><p>Wonton Hanzi does not save or upload your pictures. It keeps only the Chinese text it finds, in your history. You can turn off the camera in Settings on your iPhone and still type or paste text.</p></div></section>
+<section><h2>Text you enter</h2><div><p>Readings and dictionary meanings are looked up on your iPhone. The app reads your clipboard only when you tap Paste.</p></div></section>
+<section id="translation"><h2>Translation</h2><div><p>Sentences are translated on your iPhone by Google ML Kit. The first time, the app downloads language packs from Google. The text you translate is not sent to Google or to us.</p><p>ML Kit does send Google technical data for diagnostics and usage analytics:</p><ul><li>your device model, iOS version and app version</li><li>an ID for this installation of the app, which is not meant to identify you or your iPhone</li><li>the two languages being translated, how fast the kit runs, and any error codes</li></ul><p>As with any download, Google also receives your internet address. We cannot see this data. Read <a href="https://developers.google.com/ml-kit/ios-data-disclosure">what ML Kit collects</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p></div></section>
+<section><h2>Listening</h2><div><p>When you tap Listen, a voice built into iOS reads the text aloud. The app does not use the microphone.</p></div></section>
+<section><h2>Stored on your iPhone</h2><div><p>Wonton Hanzi keeps your history, the last text you read with its translation, and your settings. We cannot see them. They may be included in your device backup.</p><p>To delete your history, open the History tab and tap Clear. Deleting the app removes everything it stored on your iPhone.</p></div></section>
+<section><h2>Purchases</h2><div><p>Apple processes any payment for the app. We do not receive your name or payment details. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p></div></section>
+<section><h2>Reports from Apple</h2><div><p>Apple gives developers sales and download reports. If you chose to share analytics with app developers in your iPhone settings, Apple may also give us crash and usage reports. These reports do not include your photos or text.</p></div></section>
+<section><h2>Sharing</h2><div><p>We do not sell or share personal data. The only outside service in the app is Google ML Kit, as described above.</p></div></section>
+<section><h2>This website</h2><div><p>This page is hosted on GitHub Pages and sets no cookies of its own. GitHub may log visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p></div></section>
+<section><h2>Contacting us</h2><div><p>If you email us, we use your address and message only to reply. You can ask us to delete that email.</p><div class="addr"><a href="mailto:tongdinh56@gmail.com?subject=Wonton%20Hanzi">tongdinh56@gmail.com</a><button id="copy" type="button" aria-live="polite">Copy address</button></div></div></section>
+<section><h2>Changes</h2><div><p>We will update this page and its effective date if this policy changes.</p></div></section>
+</main>
+<footer><div class="in"><span>Wonton Hanzi is published by Anh Tran.</span><nav aria-label="Pages"><a href="support">Support</a></nav></div></footer>
+<script>
+const copy = document.getElementById('copy');
+copy.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('tongdinh56@gmail.com'); copy.textContent = 'Copied'; }
+  catch { copy.textContent = 'Select the address to copy'; }
+  setTimeout(() => copy.textContent = 'Copy address', 2500);
+});
+</script>
+</body>
+</html>
